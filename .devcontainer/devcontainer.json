@@ -1,0 +1,16 @@
+{
+  "name": "OS Dev Environment",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack"
+      ]
+    }
+  },
+  //以此 root 用户运行，避免权限问题
+  "remoteUser": "root"
+}
